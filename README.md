@@ -1,7 +1,5 @@
 # Compare Whisper vs Google STT
 
-**Track:** Module 1 — Speech · **When:** Week 2, Day 2 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files

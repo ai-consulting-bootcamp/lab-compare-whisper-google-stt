@@ -31,6 +31,17 @@ Your client needs to evaluate Whisper's transcription accuracy before deploying 
 
 ---
 
+## Core path
+
+1. Record or select one audio sample.
+2. Create the ground-truth transcript.
+3. Transcribe the same sample with Whisper and Google Speech-to-Text.
+4. Calculate WER for both results.
+5. Compare cost, speed, and transcript quality.
+6. Write a recommendation supported by the evidence.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must write, run, test, and explain your own code.
+
 ## Introduction
 
 Welcome to the Whisper STT Evaluation lab! In this exercise, you'll conduct a comprehensive evaluation of OpenAI's Whisper API to assess its transcription accuracy and performance. This is a real-world scenario where you need to evaluate an AI service before deploying it at scale.
@@ -128,7 +139,7 @@ This will help them make an informed decision about deploying Whisper. By workin
 
 You can use the recording functions from the `speech_recognition_breaking_points.ipynb` notebook as a reference. Here's how:
 
-1. **Open the notebook:** Navigate to `course/module-1/submodule-4-speech-recognition/content/speech_recognition_breaking_points.ipynb`
+1. **Open the notebook:** Navigate to [`speech_recognition_breaking_points.ipynb`](https://github.com/ai-consulting-bootcamp/ac-bootcamp-public/blob/main/notebooks/week-1/submodule-4-speech-recognition/speech_recognition_breaking_points.ipynb)
 
 2. **Use the recording functions:** The notebook contains helpful functions:
    - `record_audio()` - Records audio with a countdown
@@ -136,6 +147,9 @@ You can use the recording functions from the `speech_recognition_breaking_points
    - `visualize_waveform()` - Visualizes the recorded audio
 
 3. **Quick recording script:**
+<details>
+<summary>Show code for this step (python)</summary>
+
 ```python
 import sounddevice as sd
 import numpy as np
@@ -175,10 +189,17 @@ wavfile.write('my_audio_recording.wav', sr, audio_int16)
 print("✅ Saved to 'my_audio_recording.wav'")
 ```
 
+</details>
+
 **Required packages for Python recording:**
+<details>
+<summary>Show code for this step (bash)</summary>
+
 ```bash
 pip install sounddevice numpy scipy
 ```
+
+</details>
 
 **Option 2: Recording on Your Phone**
 
@@ -264,6 +285,9 @@ This step uses the same code as your previous Whisper transcription code from La
 4. Interpret the results
 
 **Code template:**
+<details>
+<summary>Show code for this step (python)</summary>
+
 ```python
 import jiwer
 import json
@@ -365,6 +389,8 @@ else:
     print("⚠ Need both Whisper transcription and ground truth to calculate WER")
 ```
 
+</details>
+
 **Expected outcome:** You should see WER values and detailed error breakdowns.
 
 **Checkpoint:** Verify that WER is calculated correctly.
@@ -461,54 +487,10 @@ else:
 
 ## Submission Guidelines
 
-### What to Submit
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
 
-**Required deliverables:**
-- [ ] Your complete `whisper_evaluation.py` file with:
-  - Whisper integration
-  - WER calculation
-  - Cost analysis
-  - Report generation
-- [ ] Your audio recording file (the one you recorded)
-- [ ] Evaluation report (1 page) including:
-  - Accuracy analysis (WER)
-  - Cost analysis
-  - Performance insights
-  - Recommendations
-- [ ] Pair comparison summary (1 page) including:
-  - Comparison of transcriptions from both students' audio
-  - Comparison of WER results
-  - Discussion of patterns and differences
-  - Insights about how different voices/audio affect transcription
-  - Joint recommendations based on both analyses
-- [ ] Screenshots or output showing:
-  - Whisper transcription (for your audio)
-  - WER calculations
-  - Cost analysis
-  - Final report
-- [ ] JSON files with:
-  - Transcription results
-  - WER metrics
-  - Cost analysis data
-
-### How to Submit
-
-**Upload your work:**
-1. **For code files:** Upload your Python script
-2. **For reports:** Upload your evaluation report (PDF or text)
-3. **For data files:** Upload JSON results
-4. **For screenshots:** Upload PNG or JPG images
-
-**Important notes:**
-- Include your analysis and reasoning
-- Show clear evaluation findings
-- Document your methodology
-- Explain your recommendations
-- The pair comparison summary should be a collaborative document (both partners can submit the same summary or individual summaries that reference each other's work)
-
-**Due date:** Check with your instructor for the specific due date.
-
----
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
 
 ## Troubleshooting
 
@@ -556,7 +538,7 @@ else:
 ## Additional Resources
 
 **Audio Recording:**
-- **Reference Notebook:** `course/module-1/submodule-4-speech-recognition/content/speech_recognition_breaking_points.ipynb` - Contains example recording functions using Python
+- **Reference Notebook:** [`speech_recognition_breaking_points.ipynb`](https://github.com/ai-consulting-bootcamp/ac-bootcamp-public/blob/main/notebooks/week-1/submodule-4-speech-recognition/speech_recognition_breaking_points.ipynb) - Contains example recording functions using Python
 - **Python Recording Libraries:**
   - [sounddevice documentation](https://python-sounddevice.readthedocs.io/)
   - [scipy.io.wavfile documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.io.wavfile.write.html)
@@ -622,3 +604,38 @@ These skills are essential for evaluating and deploying AI services in real-worl
 ---
 
 *Excellent work on completing the Whisper evaluation! You've learned how to evaluate AI services comprehensively and make data-driven recommendations - skills that are invaluable in AI consulting and development.*
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Use the same input
+
+Both systems must receive the same audio file and the same language setting.
+
+### Tip 2: Keep qualitative and numeric evidence separate
+
+Report WER as a number. Report errors such as names or missing words as examples.
+
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
