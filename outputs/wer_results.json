@@ -1,0 +1,49 @@
+{
+  "metrics": {
+    "wer": 0.07142857142857142,
+    "accuracy": 0.9285714285714286,
+    "substitutions": 6,
+    "insertions": 1,
+    "deletions": 0,
+    "hits": 92,
+    "reference_words": 98,
+    "hypothesis_words": 99
+  },
+  "errors": [
+    {
+      "type": "substitute",
+      "reference": "fourth",
+      "whisper": "4th"
+    },
+    {
+      "type": "insert",
+      "reference": "",
+      "whisper": "i"
+    },
+    {
+      "type": "substitute",
+      "reference": "i'm",
+      "whisper": "am"
+    },
+    {
+      "type": "substitute",
+      "reference": "three",
+      "whisper": "3"
+    },
+    {
+      "type": "substitute",
+      "reference": "shree",
+      "whisper": "sri"
+    },
+    {
+      "type": "substitute",
+      "reference": "want",
+      "whisper": "wanted"
+    },
+    {
+      "type": "substitute",
+      "reference": "keukenhof",
+      "whisper": "cukenhof"
+    }
+  ]
+}
