@@ -1,0 +1,10 @@
+{
+    "wer": 0.0784313725490196,
+    "accuracy": 0.9215686274509804,
+    "substitutions": 8,
+    "insertions": 0,
+    "deletions": 0,
+    "hits": 94,
+    "reference_words": 102,
+    "hypothesis_words": 102
+}
