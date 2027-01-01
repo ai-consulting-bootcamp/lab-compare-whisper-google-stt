@@ -1,0 +1,7 @@
+openai==3.65.0
+python-dotenv==1.2.4
+jiwer==4.0.0
+google-cloud-speech==2.41.0
+google-auth==2.63.7
+google-api-core==2.46.2
+pytest==9.2.0

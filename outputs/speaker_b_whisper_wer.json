@@ -1,0 +1,13 @@
+{
+  "wer": 0.0,
+  "wer_percentage": 0.0,
+  "accuracy": 1.0,
+  "accuracy_percentage": 100.0,
+  "substitutions": 0,
+  "insertions": 0,
+  "deletions": 0,
+  "hits": 89,
+  "reference_words": 89,
+  "hypothesis_words": 89,
+  "alignment": "=== SUMMARY ===\nnumber of sentences: 1\nsubstitutions=0 deletions=0 insertions=0 hits=89\n\nmer=0.00%\nwil=0.00%\nwip=100.00%\nwer=0.00%\n"
+}
