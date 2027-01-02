@@ -1,0 +1,12 @@
+
+.env
+.env.*
+!.env.example
+audio/
+credentials/
+__pycache__/
+.pytest_cache/
+
+.vscode/
+
+/outputs/*_response.json

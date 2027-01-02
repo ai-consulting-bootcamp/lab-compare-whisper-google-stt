@@ -1,0 +1,28 @@
+{
+  "source": "Actual API response",
+  "original_file": "outputs/speaker_a_google_response.json",
+  "sanitised": true,
+  "results": [
+    {
+      "alternatives": [
+        {
+          "transcript": "artificial intelligence is transforming the healthcare industry by supporting medical professionals in their daily activities speech recognition technology can help healthcare workers convert spoken information into written documentation would you seen administrative workload and improving efficiency however transcription accuracy is particularly important when dealing with medical technology should us orthopedic surgery and institution osteoporosis and cardiovascular disease"
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "transcript": " before implementing artificial intelligence in a hospital organization must evaluate its accuracy reliability"
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "transcript": " causes speed costs and data privacy human verification remains essential because even a small transcription error can have a significant consequences for patients safety"
+        }
+      ]
+    }
+  ]
+}
