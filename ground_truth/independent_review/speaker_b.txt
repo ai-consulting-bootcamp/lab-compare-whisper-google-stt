@@ -1,0 +1,5 @@
+Artificial intelligence is transforming the healthcare industry by supporting medical professionals in their daily activities. Speech recognition technology can help healthcare workers convert spoken information into written documentation, reducing administrative workload and improving efficiency.
+
+However, transcription accuracy is particularly important when dealing with medical terminology, such as orthopaedic surgery, anaesthesia, osteoporosis, and cardiovascular diseases.
+
+Before implementing artificial intelligence in hospital, organisations must evaluate its accuracy, reliability, processing speed, cost, and data privacy. Human verification remains essential because even a small transcription error could have significant consequences for patient safety.

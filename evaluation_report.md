@@ -1,4 +1,39 @@
 # Comparative Benchmarking of AI Speech-to-Text
+
+
+## Second-Round Review Update - 2 January 2027
+
+Following blinded third-party transcription and
+ground-truth verification, the original saved
+transcription outputs were re-evaluated.
+
+| Combined WER | Original reference | Third-party reference |
+|---|---:|---:|
+| Whisper | 0.00% | 0.56% |
+| Google STT V2 | 9.50% | 10.06% |
+
+The original benchmark is preserved for traceability.
+The revised findings are reported separately.
+
+All 19 automated tests passed on Python 3.11.13.
+The dependency compatibility check found no broken
+requirements.
+
+### Updated Supporting Documents
+
+- [Executive Evaluation Report](executive_report.md)
+- [Ground Truth Verification](ground_truth_verification.md)
+- [Recording Quality Log](recording_quality_log.md)
+- [Cost Analysis](cost_analysis.md)
+- [Speaker Comparison](speaker_comparison.md)
+- [Benchmark Regression Tests](tests/test_benchmark_results.py)
+- [Updated Evaluation Data](outputs/independent_reference_evaluation.json)
+
+No additional API calls were required for the review.
+The official course-partner requirement remains outstanding.
+
+---
+
 ## Healthcare Applications
 
 Author: Isata Dionne Koroma
